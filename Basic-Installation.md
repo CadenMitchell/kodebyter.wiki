@@ -1,7 +1,7 @@
 Before you can use this software you will need to install it. There are several ways to install this software so we'll go over them here.
 
 **Jump to:**
-1) [Through Reborn OS](https://github.com/CadenMitchell/kodebyter/wiki/_new#through-reborn-os)
+1) [Through Reborn OS](https://github.com/CadenMitchell/kodebyter/wiki/Basic-Installation/#through-reborn-os)
 2) [Through Another Arch-Based Distribution](https://github.com/CadenMitchell/kodebyter/wiki/_new#through-another-arch-based-distribution)
 3) [On Every Distribution](https://github.com/CadenMitchell/kodebyter/wiki/_new#on-every-distribution)
 
