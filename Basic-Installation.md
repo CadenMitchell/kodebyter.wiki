@@ -1,9 +1,9 @@
 Before you can use this software you will need to install it. There are several ways to install this software so we'll go over them here.
 
 **Jump to:**
-1) [Through Reborn OS](https://github.com/CadenMitchell/kodebyter/wiki/Basic-Installation/#through-reborn-os)
-2) [Through Another Arch-Based Distribution](https://github.com/CadenMitchell/kodebyter/wiki/Basic-Installation/#through-another-arch-based-distribution)
-3) [On Every Distribution](https://github.com/CadenMitchell/kodebyter/wiki/Basic-Installation/#on-every-distribution)
+1) [Through Reborn OS](#through-reborn-os)
+2) [Through Another Arch-Based Distribution](#through-another-arch-based-distribution)
+3) [On Every Distribution](#on-every-distribution)
 
 ## Through Reborn OS:
 [Reborn OS](https://rebornos.wordpress.com) is a small yet prosperous Linux distribution based on a powerful distribution called [Arch Linux](https://www.archlinux.org/). It is free, open source, and offers the easiest way of installing KodeByter. To install KodeByter on Reborn OS, simply go to pamac (Add/Remove Software) and search for "KodeByter." You should see a result in the "Repositories" section from the repository called "Reborn-OS." Click the check box to the left and at the bottom click "Apply." Now your software will begin installing!
@@ -29,10 +29,10 @@ Then simply run:
 
 `makepkg`
 
-_Note: If you are getting error messages, use the "On Every Distribution" section. It is longer, but should not have any errors._
+_Note: If you are getting error messages, use the "[On Every Distribution](#on-every-distribution)" section. It is longer, but should not have any errors._
 
 ## On Every Distribution:
-There is no automatic installer for [Debian](https://www.debian.org/)-based and [RedHat](https://www.redhat.com/en)-based distributions such as [Fedora](https://getfedora.org/), [Ubuntu](https://www.ubuntu.com/), [Deepin](https://www.deepin.org/en/), and [Zorin](https://zorinos.com/). You will have to place the files manually. To do this, make sure you have the package downloaded and extracted like in the "Through Another Arch-Based Distribution" section. Then, instead of running makepkg, run these commands as root:
+There is no automatic installer for [Debian](https://www.debian.org/)-based and [RedHat](https://www.redhat.com/en)-based distributions such as [Fedora](https://getfedora.org/), [Ubuntu](https://www.ubuntu.com/), [Deepin](https://www.deepin.org/en/), and [Zorin](https://zorinos.com/). You will have to place the files manually. To do this, make sure you have the package downloaded and extracted like in the "[Through Another Arch-Based Distribution](#through-another-arch-based-distribution)" section. Then, instead of running makepkg, run these commands as root:
 
 `mkdir /usr/share/kodebyter/`
 
