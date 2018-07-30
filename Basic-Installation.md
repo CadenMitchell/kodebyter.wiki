@@ -2,8 +2,8 @@ Before you can use this software you will need to install it. There are several 
 
 **Jump to:**
 1) [Through Reborn OS](https://github.com/CadenMitchell/kodebyter/wiki/Basic-Installation/#through-reborn-os)
-2) [Through Another Arch-Based Distribution](https://github.com/CadenMitchell/kodebyter/wiki/_new#through-another-arch-based-distribution)
-3) [On Every Distribution](https://github.com/CadenMitchell/kodebyter/wiki/_new#on-every-distribution)
+2) [Through Another Arch-Based Distribution](https://github.com/CadenMitchell/kodebyter/wiki/Basic-Installation/#through-another-arch-based-distribution)
+3) [On Every Distribution](https://github.com/CadenMitchell/kodebyter/wiki/Basic-Installation/#on-every-distribution)
 
 ## Through Reborn OS:
 [Reborn OS](https://rebornos.wordpress.com) is a small yet prosperous Linux distribution based on a powerful distribution called [Arch Linux](https://www.archlinux.org/). It is free, open source, and offers the easiest way of installing KodeByter. To install KodeByter on Reborn OS, simply go to pamac (Add/Remove Software) and search for "KodeByter." You should see a result in the "Repositories" section from the repository called "Reborn-OS." Click the check box to the left and at the bottom click "Apply." Now your software will begin installing!
