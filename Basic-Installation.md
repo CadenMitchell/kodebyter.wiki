@@ -8,13 +8,13 @@ Before you can use this software you will need to install it. There are several 
 ## Through Reborn OS:
 [Reborn OS](https://rebornos.wordpress.com) is a small yet prosperous Linux distribution based on a powerful distribution called [Arch Linux](https://www.archlinux.org/). It is free, open source, and offers the easiest way of installing KodeByter. To install KodeByter on Reborn OS, simply go to pamac (Add/Remove Software) and search for "KodeByter." You should see a result in the "Repositories" section from the repository called "Reborn-OS." Click the check box to the left and at the bottom click "Apply." Now your software will begin installing!
 
-The second way of installing it is with pacman. To install KodeByter on Reborn OS through pacman, open up a terminal and type:
+The second way of installing it is with pacman. To install KodeByter on Reborn OS through pacman, open up a terminal and run the following commands as root:
 
-`sudo pacman -Syy`
+`pacman -Syy`
 
 then
 
-`sudo pacman -S KodeByter`
+`pacman -S KodeByter`
 
 Now it should begin to install. If it fails you may need to try the second command another time.
 
